@@ -1,3 +1,9 @@
-site_name: My Docs
+site_name: Juan C. Laria (PhD)
+repo_name: jlaria/landing
+repo_url: https://github.com/jlaria/landing
+site_url: https://draculatheme.com/mkdocs
+copyright: Juan C. Laria
+
 theme:
-  dracula
+  name: dracula
+  logo: assets/img/profile.jpeg
